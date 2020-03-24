@@ -1,4 +1,4 @@
-****Welcome to the Algorithms_data_structures_IST4 wiki!
+## Welcome to the Algorithms_data_structures_IST4 wiki!
 ### Пошаговая инструкция для работы с Git для тех, кто хочет удобно работать с домашками:
 
 Делаете fork нашего репозитория на GitHub (кнопочка Fork в паром верхнем углу)
